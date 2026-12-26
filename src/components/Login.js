@@ -57,7 +57,7 @@ function Login() {
 
       {/* CONTENIDO */}
       <div className="auth-body">
-        <p className="auth-tagline">Organiza tu día, un task a la vez.</p>
+        <p className="auth-tagline">Organiza tu día, una responsabilidad a la vez.</p>
 
         <div className={`auth-card ${loaded ? "show" : ""}`}>
           <h2 className="auth-card-title">Iniciar Sesión</h2>
@@ -85,13 +85,13 @@ function Login() {
                   value={form.password} onChange={handleChange}
                 />
                 <span className="auth-eye" onClick={() => setShowPass(!showPass)}>
-                  {showPass ? "🙈" : "👁️"}
+                 {showPass ? "Ocultar" : "Mostrar"}
                 </span>
               </div>
               {errores.password && <span className="auth-error">{errores.password}</span>}
             </div>
 
-            <button type="submit" className="auth-btn-submit">Iniciar Sesión →</button>
+            <button type="submit" className="auth-btn-submit">Iniciar Sesión </button>
 
           </form>
 

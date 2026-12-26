@@ -13,7 +13,7 @@ function Footer() {
           Help<span>Task</span>
         </div>
         <p className="footer-copy">
-          © 2026 HelpTask. Todos los derechos reservados.
+          © 2026 HelpTask. 
         </p>
         <div className="footer-bottom-links">
           <span className="footer-bottom-link">Términos</span>

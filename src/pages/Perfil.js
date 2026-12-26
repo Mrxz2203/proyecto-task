@@ -109,10 +109,10 @@ function Perfil() {
             </div>
 
             <button type="submit" className="perfil-btn-submit">
-              Guardar cambios →
+              Guardar cambios 
             </button>
 
-            {guardado && <p className="perfil-guardado">✓ Cambios guardados correctamente.</p>}
+            {guardado && <p className="perfil-guardado"> Cambios guardados correctamente.</p>}
 
           </form>
         </div>

@@ -24,7 +24,7 @@ function Header() {
           Iniciar sesión
         </button>
         <button className="site-header-btn-solid" onClick={() => navigate("/register")}>
-          Empezar →
+          Iniciar
         </button>
       </div>
     </nav>

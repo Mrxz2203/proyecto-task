@@ -51,7 +51,7 @@ function Register() {
 
       {/* CONTENIDO */}
       <div className="auth-body">
-        <p className="auth-tagline">Organiza tu día, un task a la vez.</p>
+        <p className="auth-tagline">Organiza tu día, una responsabilidad a la vez.</p>
 
         <div className={`auth-card ${loaded ? "show" : ""}`}>
           <h2 className="auth-card-title">Crear Cuenta</h2>
@@ -91,7 +91,7 @@ function Register() {
               {errores.password && <span className="auth-error">{errores.password}</span>}
             </div>
 
-            <button type="submit" className="auth-btn-submit">Crear Cuenta →</button>
+            <button type="submit" className="auth-btn-submit">Crear Cuenta </button>
 
           </form>
 

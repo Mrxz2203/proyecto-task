@@ -76,7 +76,7 @@ function Section() {
     <section className="features-section" id="features" ref={ref}>
       <div className="features-head">
         <span className="features-eyebrow">Por qué HelpTask</span>
-        <h2>Todo lo que necesitas, nada de lo que sobra</h2>
+        <h2>Todo lo que necesitas, nada de lo que sobra.</h2>
       </div>
 
       <div className="features-grid">

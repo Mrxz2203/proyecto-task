@@ -108,10 +108,10 @@ function Dashboard() {
     <div className="dash-dropdown-name">{nombre}</div>
     <div className="dash-dropdown-divider" />
     <button className="dash-dropdown-item" onClick={() => navigate("/perfil")}>
-      👤 Ver Perfil
+       Ver Perfil
     </button>
     <button className="dash-dropdown-item danger" onClick={handleCerrarSesion}>
-      🚪 Cerrar Sesión
+       Cerrar Sesión
     </button>
   </div>
 )}
